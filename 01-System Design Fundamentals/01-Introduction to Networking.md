@@ -157,7 +157,7 @@ Therefore:
 
 ---
 
-# 4. Networking Concepts Relevant to System Design
+## 4. Networking Concepts Relevant to System Design
 
 The goal is not to become a network engineer.
 
@@ -234,7 +234,7 @@ User in Europe → CDN Edge in Europe
 
 ---
 
-# 5. The Architectural Mindset
+## 5. The Architectural Mindset
 
 The important part of learning networking for system design is **not memorizing technologies**.
 

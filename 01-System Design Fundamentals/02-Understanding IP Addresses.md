@@ -62,7 +62,7 @@ The important difference is that an IP address is a **network address**, not an 
 
 ---
 
-# 2. IPv4
+## 2. IPv4
 
 **IPv4 (Internet Protocol version 4)** uses **32-bit addresses**.
 
@@ -103,7 +103,7 @@ is useful as a simplified mental model, but technically IPv4 is **the protocol**
 
 ---
 
-# 3. IPv4 in a Home Network
+## 3. IPv4 in a Home Network
 
 IPv4 is not only used when communicating across the public Internet.
 
@@ -137,7 +137,7 @@ IP addressing is used both for **local/private networks** and for communication 
 
 ---
 
-# 4. How Devices Get IP Addresses
+## 4. How Devices Get IP Addresses
 
 A device does not necessarily permanently own an IP address.
 
@@ -165,7 +165,7 @@ The mechanism commonly responsible for automatically assigning addresses on loca
 
 ---
 
-# 5. IPv4 Address Exhaustion
+## 5. IPv4 Address Exhaustion
 
 The original Internet was designed for a much smaller number of connected systems.
 
@@ -202,7 +202,7 @@ NAT helped extend the usable lifetime of IPv4, but introduced additional network
 
 ---
 
-# 6. IPv6
+## 6. IPv6
 
 **IPv6 (Internet Protocol version 6)** uses **128-bit addresses**.
 
@@ -224,7 +224,7 @@ Instead of heavily relying on address-sharing techniques, modern architectures c
 
 ---
 
-# 7. IPv4 vs IPv6
+## 7. IPv4 vs IPv6
 
 |                | IPv4              | IPv6                |
 | -------------- | ----------------- | ------------------- |
@@ -258,7 +258,7 @@ Organizations must consider:
 
 ---
 
-# 8. Public vs Private IP Addresses
+## 8. Public vs Private IP Addresses
 
 Not every machine in a production system should be reachable from the Internet.
 
@@ -341,7 +341,7 @@ Only selected components need to be publicly reachable.
 
 ---
 
-# 9. Why Private IPs Matter
+## 9. Why Private IPs Matter
 
 Private IPs solve two major architectural problems.
 
@@ -384,7 +384,7 @@ This reduces the system's attack surface.
 
 ---
 
-# 10. IP Addressing in Distributed Systems
+## 10. IP Addressing in Distributed Systems
 
 At small scale, IP addressing may look simple:
 
@@ -436,7 +436,7 @@ Each communication path depends on networking.
 
 ---
 
-# 11. IP Addressing and Security
+## 11. IP Addressing and Security
 
 Network boundaries are an important part of security architecture.
 
@@ -472,7 +472,7 @@ The database should generally not be directly exposed to arbitrary Internet traf
 
 ---
 
-# 12. Dynamic Infrastructure
+## 12. Dynamic Infrastructure
 
 Modern systems are dynamic.
 
@@ -499,7 +499,7 @@ This becomes especially important with microservices, where a request may travel
 
 ---
 
-# 13. The System Design Perspective
+## 13. The System Design Perspective
 
 At first, an IP address looks like a simple networking detail.
 
@@ -535,7 +535,7 @@ Therefore:
 
 ---
 
-# 14. Key Mental Models
+## 14. Key Mental Models
 
 ### IP address
 
@@ -563,7 +563,7 @@ Therefore:
 
 ---
 
-# 15. Final Takeaway
+## 15. Final Takeaway
 
 The most important thing to remember is not the numbers `32` and `128`.
 

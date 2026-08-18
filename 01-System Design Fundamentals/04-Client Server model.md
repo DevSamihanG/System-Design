@@ -67,7 +67,7 @@ Therefore, system design must consider both **computation** and **communication*
 
 ---
 
-# 2. A Simple Example
+## 2. A Simple Example
 
 Suppose you open an Amazon page.
 
@@ -117,7 +117,7 @@ This is one of the fundamental ideas of distributed systems:
 
 ---
 
-# 3. Request-Response Model
+## 3. Request-Response Model
 
 The most common client-server communication pattern is **request-response**.
 
@@ -158,7 +158,7 @@ The interaction then ends.
 
 ---
 
-# 4. What Actually Happens When a User Opens a Website?
+## 4. What Actually Happens When a User Opens a Website?
 
 Consider:
 
@@ -220,7 +220,7 @@ So DNS and client-server communication are connected, but they solve different p
 
 ---
 
-# 5. One User Action Can Cause Many Requests
+## 5. One User Action Can Cause Many Requests
 
 Loading a webpage is rarely just one network request.
 
@@ -265,7 +265,7 @@ This becomes increasingly important as systems become distributed.
 
 ---
 
-# 6. Communication Is Not Free
+## 6. Communication Is Not Free
 
 Every network interaction introduces overhead.
 
@@ -304,7 +304,7 @@ Therefore, system architects try to:
 
 ---
 
-# 7. Persistent Communication
+## 7. Persistent Communication
 
 The request-response model works extremely well when the client occasionally asks for something.
 
@@ -354,7 +354,7 @@ The choice depends on the application's requirements.
 
 ---
 
-# 8. Synchronous Communication
+## 8. Synchronous Communication
 
 In **synchronous communication**, the caller waits for the operation to complete.
 
@@ -408,7 +408,7 @@ Synchronous communication is common for operations where the user needs an immed
 
 ---
 
-# 9. Asynchronous Communication
+## 9. Asynchronous Communication
 
 In **asynchronous communication**, the caller does not need to wait for the work to finish.
 
@@ -499,7 +499,7 @@ This is useful for long-running or background operations.
 
 ---
 
-# 10. Synchronous vs Asynchronous
+## 10. Synchronous vs Asynchronous
 
 Neither model is universally better.
 
@@ -532,7 +532,7 @@ The user gets an immediate response for the important operation, while secondary
 
 ---
 
-# 11. Stateless Servers
+## 11. Stateless Servers
 
 A **stateless server** does not depend on information stored locally from previous requests.
 
@@ -570,7 +570,7 @@ requests can continue being handled by the remaining servers.
 
 ---
 
-# 12. Stateful Servers
+## 12. Stateful Servers
 
 A **stateful server** maintains information about previous interactions locally or depends on a particular ongoing session.
 
@@ -605,7 +605,7 @@ Stateful systems may require mechanisms such as:
 
 ---
 
-# 13. Stateless vs Stateful Servers
+## 13. Stateless vs Stateful Servers
 
 One of the important architectural decisions in distributed systems is determining **where application state lives**.
 
@@ -970,7 +970,7 @@ This distinction becomes extremely important when we later discuss **load balanc
 
 ---
 
-# 14. A System Can Be Both Client and Server
+## 14. A System Can Be Both Client and Server
 
 "Client" and "server" describe a **role in a particular interaction**, not a permanent identity.
 
@@ -1016,7 +1016,7 @@ Different components play different client/server roles depending on the communi
 
 ---
 
-# 15. Client-Server Model in Modern Architectures
+## 15. Client-Server Model in Modern Architectures
 
 The client-server model remains the foundation even when architectures become much more complicated.
 
@@ -1059,7 +1059,7 @@ These may look like different architectures, but the underlying idea remains:
 
 ---
 
-# 16. Putting Everything Together
+## 16. Putting Everything Together
 
 We can now connect the networking concepts learned so far:
 
@@ -1109,7 +1109,7 @@ This separation of responsibilities is the foundation for building larger distri
 
 ---
 
-# 17. Key Takeaways
+## 17. Key Takeaways
 
 1. The **client-server model** separates requesters from providers of services.
 

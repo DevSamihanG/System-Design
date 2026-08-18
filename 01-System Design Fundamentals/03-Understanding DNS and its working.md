@@ -417,7 +417,7 @@ TTL becomes particularly important during:
 
 ---
 
-# 8. DNS Does Not Fetch the Webpage
+## 8. DNS Does Not Fetch the Webpage
 
 This distinction is extremely important.
 
@@ -443,7 +443,7 @@ The browser can now communicate with the destination.
 
 ---
 
-# 9. What Happens After DNS Returns the IP?
+## 9. What Happens After DNS Returns the IP?
 
 Suppose DNS returns:
 
@@ -477,7 +477,7 @@ The important distinction is:
 
 ---
 
-# 10. Domain Name vs URL Path
+## 10. Domain Name vs URL Path
 
 Consider:
 
@@ -518,7 +518,7 @@ Therefore:
 
 ---
 
-# 11. Where Does the HTTP Request Go?
+## 11. Where Does the HTTP Request Go?
 
 The IP returned by DNS does not necessarily belong directly to an application server.
 
@@ -554,7 +554,7 @@ The user does not need to know which application server processes the request.
 
 ---
 
-# 12. Application Processing
+## 12. Application Processing
 
 The application server receives the HTTP request.
 
@@ -588,7 +588,7 @@ The application then constructs an HTTP response.
 
 ---
 
-# 13. HTTP Response
+## 13. HTTP Response
 
 The server sends a response back to the browser.
 
@@ -609,7 +609,7 @@ The response travels back through the network to the browser.
 
 ---
 
-# 14. Browser Rendering
+## 14. Browser Rendering
 
 Receiving the initial HTML does not necessarily mean the browser is finished.
 
@@ -647,7 +647,7 @@ This is why opening one webpage can result in many network requests.
 
 ---
 
-# 15. Complete Request Flow
+## 15. Complete Request Flow
 
 A simplified end-to-end flow is:
 
@@ -697,7 +697,7 @@ The important conceptual separation is:
 
 ---
 
-# 16. DNS in Large-Scale Architecture
+## 16. DNS in Large-Scale Architecture
 
 At Internet scale, DNS can become an architectural tool.
 
@@ -752,7 +752,7 @@ The goal is to serve content closer to the user and reduce latency.
 
 ---
 
-# 17. DNS and Availability
+## 17. DNS and Availability
 
 DNS is itself critical infrastructure.
 
@@ -784,7 +784,7 @@ DNS is also a target for attacks such as:
 
 ---
 
-# 18. DNS and System Design
+## 18. DNS and System Design
 
 DNS influences several system-design concerns.
 
@@ -824,7 +824,7 @@ rather than needing to know:
 
 ---
 
-# 19. Important Clarification: DNS Is Not Always Queried
+## 19. Important Clarification: DNS Is Not Always Queried
 
 It is incorrect to say:
 
@@ -858,7 +858,7 @@ Therefore:
 
 ---
 
-# 20. IPv4, IPv6 and DNS
+## 20. IPv4, IPv6 and DNS
 
 DNS itself is not IPv4.
 
@@ -894,7 +894,7 @@ The important distinction is:
 
 ---
 
-# 21. Key Mental Model
+## 21. Key Mental Model
 
 The entire process can be remembered as:
 
@@ -940,7 +940,7 @@ think:
 
 ---
 
-# 22. System Design Takeaways
+## 22. System Design Takeaways
 
 - DNS is a **distributed hierarchical naming system**.
 - DNS translates domain names into network addresses.
@@ -961,7 +961,7 @@ think:
 
 ---
 
-# 23. One Sentence to Remember
+## 23. One Sentence to Remember
 
 > **DNS gives the client the destination, networking gets it there, HTTP describes what is wanted, the application processes the request, and the browser renders the response.**
 

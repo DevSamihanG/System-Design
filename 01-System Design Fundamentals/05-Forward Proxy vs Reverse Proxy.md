@@ -31,7 +31,7 @@ Reverse Proxy  → works on behalf of the SERVER
 
 ---
 
-# 2. Forward Proxy — Client Side
+## 2. Forward Proxy — Client Side
 
 A **forward proxy** sits between the client and the outside world.
 
@@ -98,7 +98,7 @@ The common theme is:
 
 ---
 
-# 3. Real-World Forward Proxy Technologies
+## 3. Real-World Forward Proxy Technologies
 
 These are technologies you should recognize:
 
@@ -136,7 +136,7 @@ They solve overlapping problems using different networking mechanisms.
 
 ---
 
-# 4. Reverse Proxy — Server Side
+## 4. Reverse Proxy — Server Side
 
 Now flip the architecture around.
 
@@ -160,7 +160,7 @@ This is the key distinction from a forward proxy.
 
 ---
 
-# 5. The Analogy We Developed Earlier
+## 5. The Analogy We Developed Earlier
 
 You described the reverse proxy very well earlier:
 
@@ -198,7 +198,7 @@ And this becomes particularly useful when you have many backend servers.
 
 ---
 
-# 6. Why Reverse Proxies Become Powerful
+## 6. Why Reverse Proxies Become Powerful
 
 Suppose your application starts with one server:
 
@@ -257,7 +257,7 @@ without changing what the client connects to.
 
 ---
 
-# 7. Real-World Reverse Proxy Technologies
+## 7. Real-World Reverse Proxy Technologies
 
 These are **very important names to recognize in system design**.
 
@@ -330,7 +330,7 @@ You don't necessarily deploy NGINX yourself in these cases. The cloud provider m
 
 ---
 
-# 8. Forward vs Reverse — The Best Mental Model
+## 8. Forward vs Reverse — The Best Mental Model
 
 This is the version I'd **definitely keep in your notes**:
 
@@ -376,7 +376,7 @@ REVERSE  = Internet → SERVER
 
 ---
 
-# 9. The "Police" Analogy We Discussed
+## 9. The "Police" Analogy We Discussed
 
 You previously described:
 
@@ -421,7 +421,7 @@ That's actually a much better mental distinction than memorizing definitions.
 
 ---
 
-# 10. Reverse Proxy ≠ Load Balancer
+## 10. Reverse Proxy ≠ Load Balancer
 
 This is important because we're about to move into load balancing.
 
@@ -463,7 +463,7 @@ Instead:
 
 ---
 
-# 11. Where This Fits in Our System Design Journey
+## 11. Where This Fits in Our System Design Journey
 
 This is where the networking concepts we've covered start connecting:
 
