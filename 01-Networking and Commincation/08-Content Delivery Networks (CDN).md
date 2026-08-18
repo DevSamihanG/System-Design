@@ -1,5 +1,3 @@
-Absolutely. I’ll keep this in the same format we've been using: **filtered, repo-ready notes**, not a transcript rewrite. I’ll also make the distinction between **CDN vs reverse proxy vs load balancer vs API gateway** clear, because that is becoming important now.
-
 # Content Delivery Networks (CDN)
 
 ## 1. What is a CDN?
@@ -36,7 +34,7 @@ The user is generally served by an appropriate nearby/healthy edge location.
 
 ---
 
-# 2. Why do we need a CDN?
+## 2. Why do we need a CDN?
 
 Without a CDN, a globally distributed application can face three major problems.
 
@@ -101,7 +99,7 @@ A CDN can cache the content and serve subsequent requests directly from the edge
 
 ---
 
-# 3. Basic CDN Architecture
+## 3. Basic CDN Architecture
 
 A CDN primarily consists of three conceptual pieces.
 
@@ -160,7 +158,7 @@ The objective is to find an efficient and healthy edge.
 
 ---
 
-# 4. How a CDN Handles a Request
+## 4. How a CDN Handles a Request
 
 The most important concept is:
 
@@ -234,7 +232,7 @@ This is why CDN performance often improves as content gets populated into caches
 
 ---
 
-# 5. CDN Cache Hit vs Cache Miss
+## 5. CDN Cache Hit vs Cache Miss
 
 | Situation      | Flow                               | Result                                     |
 | -------------- | ---------------------------------- | ------------------------------------------ |
@@ -245,7 +243,7 @@ The architectural goal is generally to maximize useful cache hits while keeping 
 
 ---
 
-# 6. What Can a CDN Cache?
+## 6. What Can a CDN Cache?
 
 CDNs are especially effective for content that is requested repeatedly.
 
@@ -288,7 +286,7 @@ The origin does dramatically less work.
 
 ---
 
-# 7. CDN and Dynamic Content
+## 7. CDN and Dynamic Content
 
 CDNs aren't limited to completely static websites.
 
@@ -330,7 +328,7 @@ Modern CDNs can accelerate some dynamic and API workloads as well.
 
 ---
 
-# 8. CDN Performance Benefits
+## 8. CDN Performance Benefits
 
 ### Reduced latency
 
@@ -360,7 +358,7 @@ The CDN's distributed infrastructure can absorb large volumes of requests.
 
 ---
 
-# 9. CDN Reliability
+## 9. CDN Reliability
 
 A CDN also improves resilience.
 
@@ -381,7 +379,7 @@ This contributes to availability and resilience.
 
 ---
 
-# 10. CDN and Security
+## 10. CDN and Security
 
 Because traffic passes through the CDN before reaching the origin, the CDN can act as a protective layer.
 
@@ -409,7 +407,7 @@ the CDN can absorb/filter much of the unwanted traffic before it reaches the ori
 
 ---
 
-# 11. Content Optimization at the Edge
+## 11. Content Optimization at the Edge
 
 Modern CDNs can also optimize content before delivering it.
 
@@ -439,7 +437,7 @@ This reduces the amount of data the user needs to download.
 
 ---
 
-# 12. Edge Computing
+## 12. Edge Computing
 
 The concept has evolved further.
 
@@ -475,7 +473,7 @@ The idea is:
 
 ---
 
-# 13. CDN vs Load Balancer vs Reverse Proxy vs API Gateway
+## 13. CDN vs Load Balancer vs Reverse Proxy vs API Gateway
 
 This is particularly important given what we've already learned.
 
@@ -560,7 +558,7 @@ The load balancer asks:
 
 ---
 
-# 14. The Big Picture
+## 14. The Big Picture
 
 You can now start thinking of a large architecture as **layers solving different problems**:
 
@@ -601,7 +599,7 @@ You can now start thinking of a large architecture as **layers solving different
 
 ---
 
-# 15. System Design Perspective
+## 15. System Design Perspective
 
 The reason CDNs are important isn't simply:
 
@@ -640,7 +638,7 @@ And the **mental distinction** I want you to retain is:
 That distinction will become very useful when we start putting these components together into actual system-design architectures.
 
 ---
-## Q: "Is a CDN only used for serving static assets like images and CSS, while APIs are used for accessing functionality? Am I right in thinking they serve different purposes?"
+### Q: Is a CDN only used for serving static assets like images and CSS, while APIs are used for accessing functionality? Am I right in thinking they serve different purposes?"
 
 You're **mostly right**, but there is one important correction.
 
@@ -731,7 +729,7 @@ So the CDN might simply pass it through to the backend.
 
 ---
 
-# The better mental model
+## The better mental model
 
 Don't classify CDN based on:
 
